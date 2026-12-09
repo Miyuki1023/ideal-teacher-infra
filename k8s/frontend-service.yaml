@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: frontend-service
+  namespace: ideal-teacher
+spec:
+  type: ClusterIP
+  selector:
+    app: ideal-teacher-frontend
+  ports:
+    - port: 3000
+      targetPort: 3000

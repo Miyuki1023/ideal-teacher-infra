@@ -1,0 +1,14 @@
+# Local configuration and credentials
+/.env
+/.env.compose
+/.env.*
+!/.env.compose.example
+
+# Independent application checkouts
+/Backend/
+/Frontend/
+
+# Local tooling
+/.idea/
+/.vscode/
+/node_modules/
