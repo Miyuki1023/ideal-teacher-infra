@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: ideal-teacher-config
+  namespace: ideal-teacher
+data:
+  NODE_ENV: "production"
+  PORT: "4000"
+  SUPABASE_URL: "https://YOUR_PROJECT_REF.supabase.co"
+  SUPABASE_JWKS_URL: "https://YOUR_PROJECT_REF.supabase.co/auth/v1/.well-known/jwks.json"
+  CORS_ORIGIN: "https://ideal-teacher.example.com"
+  SMTP_HOST: ""
+  SMTP_PORT: "587"
+  SMTP_SECURE: "false"
+  SMTP_FROM: "Ideal Teacher <no-reply@idealteacher.local>"
+  PASSWORD_RESET_CODE_TTL_MINUTES: "15"
