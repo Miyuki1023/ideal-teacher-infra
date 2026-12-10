@@ -5,8 +5,14 @@ metadata:
   namespace: ideal-teacher
   annotations:
     nginx.ingress.kubernetes.io/proxy-body-size: "10m"
+    nginx.ingress.kubernetes.io/ssl-redirect: "true"
+    nginx.ingress.kubernetes.io/force-ssl-redirect: "true"
 spec:
   ingressClassName: nginx
+  tls:
+    - hosts:
+        - ideal-teacher.example.com
+      secretName: ideal-teacher-tls
   rules:
     - host: ideal-teacher.example.com
       http:
