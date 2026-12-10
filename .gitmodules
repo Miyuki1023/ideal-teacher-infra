@@ -1,0 +1,7 @@
+[submodule "Backend/profeidealBackend"]
+	path = Backend/profeidealBackend
+	url = https://github.com/Miyuki1023/profeidealBackend.git
+
+[submodule "Frontend/ideal-teacher-frontend"]
+	path = Frontend/ideal-teacher-frontend
+	url = https://github.com/Miyuki1023/ideal-teacher-frontend.git
